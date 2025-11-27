@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fce4ec;           /* rose très clair */
+  color: #333;
+}
+
+/* Bande rose en haut */
+.hero {
+  background: linear-gradient(180deg, #8162f0, #9e8ff4);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+/* Cercle avec initiales */
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Nom + sous‑titre */
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 14px;
+}
+
+/* Menu centré */
+.menu {
+  margin-top: 20px;
+}
+
+.menu a {
+  margin: 0 12px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Blocs blancs comme sur l’image */
+.block {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.block h2 {
+  color: #321ee9;
+  margin-bottom: 10px;
+}
+
+.block ul {
+  list-style: none;
+}
+
+.block li {
+  margin: 5px 0;
+}
